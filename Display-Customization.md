@@ -1,6 +1,6 @@
-The display interface for `super` dialogs and notifications can be customized in a variety of ways to better suite your organizational requirements.
+The display interface for `super` dialogs and notifications can be customized in a variety of ways to better suit your organizational requirements.
 
-Note that options differ between interactive dialogs (that appear in the middle of the screen and are expecting a response from the user) and temporary notifications (that appear in the top right and dissmiss automatically). Detailed documentation regarding customizing other display behavior options (like adding dialog timeouts) can be [found here](https://github.com/Macjutsu/super/wiki/Dialog-Timeouts), and customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display-Language).
+Note that options differ between interactive dialogs (that appear in the middle of the screen and are expecting a response from the user) and temporary notifications (that appear in the top right and dismiss automatically). Detailed documentation regarding customizing other display behavior options (like adding dialog timeouts) can befound here(https://github.com/Macjutsu/super/wiki/Dialog-Timeouts), and customizing the display language can befound here(https://github.com/Macjutsu/super/wiki/Display-Language).
 
 ## Display Icon Size
 
@@ -32,13 +32,13 @@ __Configuration profile example:__
 `<key>DisplayIconFile</key>`  
 `<string>/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns</string>`
 
-If a local path or web URL can not be found then the default System Settings (or System Preferences) icon is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
+If a local path or web URL cannot be found, then the default System Settings (or System Preferences) icon is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces, then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy), do not use single quotes.
 
 This option also specifies the failover display icon should there be an error with either the `--display-icon-light-file` or `--display-icon-dark-file` options.
 
 __A custom icon in an update dialog__
 
-![A custom icon in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Custom-Icon-Update-Dialog.png)
+![A custom icon in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/5.1.x/Custom-Icon-Update-Dialog.png)
 
 ## Custom Light Mode Display Icon
 
@@ -54,7 +54,7 @@ __Configuration profile example:__
 `<key>DisplayIconLightFile</key>`  
 `<string>/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns</string>`
 
-If a local path or web URL can not be found or the system appearance mode cannot be determined, then the `--display-icon-file` option is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
+If a local path or web URL cannot be found or the system appearance mode cannot be determined, then the `--display-icon-file` option is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces, then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy), do not use single quotes.
 
 ## Custom Dark Mode Display Icon
 
@@ -70,27 +70,23 @@ __Configuration profile example:__
 `<key>DisplayIconDarkFile</key>`  
 `<string>/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns</string>`
 
-If a local path or web URL can not be found or the system appearance mode cannot be determined, then the `--display-icon-file` option is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
+If a local path or web URL cannot be found or the system appearance mode cannot be determined, then the `--display-icon-file` option is used. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces, then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy), do not use single quotes.
 
 ## Custom Display Accessory
 
-Most interactive dialogs (not the insufficient storage or power required dialogs) can be easily customized via several display accessory options. The display accessory content appears below any deferral or deadline text but above any interactive item like the deferral pop-up menu or user authentication field.
+Most interactive dialogs (except for the insufficient storage or power required dialogs) can be easily customized via several display accessory options. The display accessory content appears below any deferral or deadline text but above any interactive item like the deferral pop-up menu or user authentication field.
 
-Display accessory content can accept custom; plain text, Markdown formated text, html formated text, image, or video content. As shown in the example screenshots, HTML-based display accessories can be shown with or without a white bounding box. The plain text display accessory must always show a bounding box, while image and video display accessories do not have the option to show a white bounding box.
+Display accessory content can accept custom; plain text, Markdown formatted text, HTML formatted text, image, or video content. As shown in the example screenshots, HTML-based display accessories can be shown with or without a white bounding box. The plain text display accessory must always show a bounding box, while image and video display accessories do not have the option to show a white bounding box.
 
 If you are using both a display accessory and a dialog timeout option at the same time, a limitation of IBM Notifier prevents the timeout countdown from being displayed in the dialog. However, the timeout still expires in the specified time.
 
 __An HTML display accessory in an update dialog__
 
-![An HTML display accessory in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Display-Accessory-Update-Dialog.png)
-
-__An HTML display accessory with bounding box in an update dialog__
-
-![An HTML display accessory with bounding box in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Display-Accessory-Box-Update-Dialog.png)
+![An HTML display accessory in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/5.1.x/Display-Accessory-Update-Dialog.png)
 
 ### Display Accessory Types
 
-Specifying a display accessory requires at least two separate options. The first required display accessory option is the `--display-accessory-type` option which accepts a single word string that defines the file type of the display accessory content.
+Specifying a display accessory requires at least two separate options. The first required display accessory option is the `--display-accessory-type` option, which accepts a single word string that defines the file type of the display accessory content.
 
 __Command option example:__  
 `--display-accessory-type=TEXTBOX`
@@ -98,19 +94,19 @@ __Command option example:__
 __Command option disable example:__  
 `--display-accessory-type=X`
 
-__Configuration profile example:__  
+__Configuration profile example:__   
 `<key>DisplayAccessoryType</key>`  
 `<string>TEXTBOX</string>`
 
 There can only be one display accessory type for all dialogs. The following display accessory types are supported:
 
-- Plain text or Markdown formated text in a white bounding box inside the dialogs:  
+- Plain text or Markdown formatted text in a white bounding box inside the dialogs:  
 `--display-accessory-type=TEXTBOX`
 
-- HTML formated text in a white bounding box inside the dialog:  
+- HTML formatted text in a white bounding box inside the dialog (macOS 15 or earlier):  
 `--display-accessory-type=HTMLBOX`
 
-- HTML formated text with a "blank" background as if part of the dialogs:  
+- HTML formatted text with a "blank" background as if part of the dialogs:  
 `--display-accessory-type=HTML`
 
 - Display an image inside the dialogs:  
@@ -154,16 +150,19 @@ There are multiple display accessory content path options available if you want 
 - Display accessory content when the workflow target is a macOS __upgrades__:  
 `--display-accessory-macos-major-upgrade-file=/local/path or URL`
 
-- Display accessory content when the workflow target is a non-system Apple software updates __upgrades__:  
+- Display accessory content when the workflow target is a non-system Apple software updates:  
 `--display-accessory-non-system-updates-file=/local/path or URL`
 
-- Display accessory content when the workflow target is a Jamf Pro Policy Triggers __upgrades__:  
+- Display accessory content when the workflow target is a Safari update:  
+`--display-accessory-safari-update-file=/local/path or URL`
+
+- Display accessory content when the workflow target is a Jamf Pro Policy Triggers:  
 `--display-accessory-jamf-policy-triggers-file=/local/path or URL`
 
-- Display accessory content when the workflow target is to forcibly restarting the computer without updates __upgrades__:  
+- Display accessory content when the workflow target is to forcibly restart the computer without updates:  
 `--display-accessory-restart-without-updates-file=/local/path or URL`
 
-If a local path or web URL can not be found then the display accessory is not shown. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
+If a local path or web URL cannot be found, then the display accessory is not shown. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces, then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy), do not use single quotes.
 
 The Super-Friends folder contains several [display accessory example files](https://github.com/Macjutsu/super/tree/main/Super-Friends).
 
@@ -172,9 +171,9 @@ The Super-Friends folder contains several [display accessory example files](http
 A plain text string or URL to open when the user clicks the help button (question mark icon) or the warning button (exclamation mark icon) in all interactive dialogs (but not notifications).
 
 __Command option examples for text:__  
-`--display-help-button-string='For assistance please contact 555-123-4567'`
+`--display-help-button-string='For assistance, please contact 555-123-4567'`
 
-`--display-warning-button-string='For assistance please contact 555-123-4567'`
+`--display-warning-button-string='For assistance, please contact 555-123-4567'`
 
 __Command option examples for URL:__  
 `--display-help-button-string=https://support.apple.com/en-us/HT201222`
@@ -188,10 +187,10 @@ __Command option disable examples:__
 
 __Configuration profile examples for text:__  
 `<key>DisplayHelpButtonString</key>`  
-`<string>For assistance please contact 555-123-4567</string>`
+`<string>For assistance, please contact 555-123-4567</string>`
 
 `<key>DisplayWarningButtonString</key>`  
-`<string>For assistance please contact 555-123-4567</string>`
+`<string>For assistance, please contact 555-123-4567</string>`
 
 __Configuration profile examples for URL:__  
 `<key>DisplayHelpButtonString</key>`  
@@ -200,15 +199,14 @@ __Configuration profile examples for URL:__
 `<key>DisplayWarningButtonString</key>`  
 `<string>https://support.apple.com/en-us/HT201222</string>`
 
-You can specify just one button or both help and warning buttons at the same time. If you specify a plain text string then a pop-up appears when the user selects a button. Conversely, if you specify a URL it opens in the appropriate default helper application. Supported URL types are; http://, https://, mailto:, and jamfselfservice://.
+You can specify just one button or both help and warning buttons at the same time. If you specify a plain text string, then a pop-up appears when the user selects a button. Conversely, if you specify a URL, it opens in the appropriate default helper application. Supported URL types are: http://, https://, mailto:, and jamfselfservice://.
 
-If a web URL cannot be found then the button is not shown. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
+If a web URL cannot be found, then the button is not shown. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces, then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy), do not use single quotes.
 
 __The help button in an update dialog__
 
-![The help button in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Help-Button-Update-Dialog.png)
+![The help button in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/5.1.x/Help-Button-Update-Dialog.png)
 
 __The warning button in an update dialog__
 
-![The warning button in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Warning-Button-Box-Update-Dialog.png)
-
+![The warning button in an update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/5.1.x/Warning-Button-Box-Update-Dialog.png)

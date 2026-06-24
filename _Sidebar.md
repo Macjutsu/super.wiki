@@ -8,13 +8,15 @@
 
 ## Installation Options
 
-[macOS Updates and Upgrades](https://github.com/Macjutsu/super/wiki/macOS-Updates-and-Upgrades)
+[Install macOS Updates and Upgrades](https://github.com/Macjutsu/super/wiki/Install-macOS-Updates-and-Upgrades)
 
 [Install Non-System Items](https://github.com/Macjutsu/super/wiki/Install-Non-System-Items)
 
+[Install Jamf Pro Policies](https://github.com/Macjutsu/super/wiki/Install-Jamf-Pro-Policies)
+
 ## Workflow Options
 
-[User Initiated Workflows](https://github.com/Macjutsu/super/wiki/User-Initiated-Workflows)
+[User Initiated "Self Service" Workflows](https://github.com/Macjutsu/super/wiki/User-Initiated-Workflows)
 
 [Alternate Workflows](https://github.com/Macjutsu/super/wiki/Alternate-Workflows)
 
@@ -28,7 +30,7 @@
 
 [Date Deadlines](https://github.com/Macjutsu/super/wiki/Date-Deadlines)
 
-##  Scheduling Options
+## Scheduling Options
 
 [Workflow Schedule Behavior](https://github.com/Macjutsu/super/wiki/Workflow-Schedule-Behavior)
 
@@ -56,11 +58,11 @@
 
 [Troubleshooting](https://github.com/Macjutsu/super/wiki/Troubleshooting)
 
-[macOS Software Update History](https://github.com/Macjutsu/super/wiki/macOS-Software-Update-History)
-
 ## Deployment
 
-[Configure Settings](https://github.com/Macjutsu/super/wiki/Configure-Settings)
+[Configure and Deploy](https://github.com/Macjutsu/super/wiki/Configure-and-Deploy)
+
+[Advanced Alternate Configurations](https://github.com/Macjutsu/super/wiki/Advanced-Alternate-Configurations)
 
 [Apple Software Update Settings](https://github.com/Macjutsu/super/wiki/Apple-Software-Update-Settings)
 
