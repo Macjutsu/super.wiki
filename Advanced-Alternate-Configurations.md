@@ -38,7 +38,7 @@ __Command option example:__
 
 Any other workflow options specified at the same time (or in the same command line) are added to an alternate settings file located at __/Library/Management/super/configs/com.macjutsu.super.ConfigurationName.plist__.
 
-__Note that some `super` command line options cannot be saved to an advanced alternate configuration. Please refer to [this spreadsheet (tab-separated values)](https://github.com/Macjutsu/super/blob/main/Super-Friends/super-migration-options-v5.1.0.tsv) for `super` command line options that are compatible with advanced alternate configurations].__
+__Note that some `super` command line options cannot be saved to an advanced alternate configuration. Please refer to [this spreadsheet (tab-separated values)](https://github.com/Macjutsu/super/blob/main/Super-Friends/super-migration-options-v5.1.0.tsv) for `super` command line options that are compatible with advanced alternate configurations.__
 
 ## Clone or Edit an Alternate Configuration
 
@@ -49,7 +49,7 @@ __Command option example:__
 
 This option must be used along with the `--config-edit=ConfigurationName` option to specify (a new or existing) settings file for the copy of the cloned configuration. Any additional options specified in the same run are also applied to the destination settings file.
 
-__Note that some `super` command line options cannot be saved to an advanced alternate configuration. Please refer to [this spreadsheet (tab-separated values)](https://github.com/Macjutsu/super/blob/main/Super-Friends/super-migration-options-v5.1.0.tsv) for `super` command line options that are compatible with advanced alternate configurations].__
+__Note that some `super` command line options cannot be saved to an advanced alternate configuration. Please refer to [this spreadsheet (tab-separated values)](https://github.com/Macjutsu/super/blob/main/Super-Friends/super-migration-options-v5.1.0.tsv) for `super` command line options that are compatible with advanced alternate configurations.__
 
 ## Delete a Specific Alternate Configuration
 
